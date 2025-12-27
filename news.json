@@ -1,7 +1,9 @@
-[
+{
+  "channelIDs": [
   "120363418722550051@newsletter",
   "120363402995241228@newsletter",
   "120363422101095398@newsletter",
   "120363422596210570@newsletter",
   "120363403780775083@newsletter"
-]
+  ]
+}
